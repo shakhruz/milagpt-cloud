@@ -1,0 +1,39 @@
+{
+  "name": "milagpt-cloud",
+  "version": "0.1.0",
+  "description": "Personal AI assistant in Telegram. Clone, run Claude Code, say go.",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsdown src/index.ts --format esm --out-dir dist",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "grammy": "^1.40.0",
+    "yaml": "^2.8.0",
+    "dotenv": "^17.0.0"
+  },
+  "devDependencies": {
+    "tsdown": "^0.20.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.9.0",
+    "@types/node": "^22.0.0"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shakhruz/milagpt-cloud"
+  },
+  "keywords": [
+    "ai-assistant",
+    "telegram-bot",
+    "personal-ai",
+    "fly-io",
+    "docker"
+  ]
+}

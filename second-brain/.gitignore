@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+logs/
+vault/daily/
+vault/thoughts/ideas/*.md
+vault/thoughts/learnings/*.md
+vault/thoughts/reflections/*.md
+vault/thoughts/projects/*.md
+vault/thoughts/tasks/*.md
+vault/weekly/*.md
+vault/summaries/*.md
+vault/blog/*.md
+vault/attachments/
+vault/.sessions/
+!vault/**/.gitkeep

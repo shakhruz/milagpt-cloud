@@ -1,0 +1,13 @@
+services:
+  picoclaw:
+    build: .
+    env_file: .env
+    ports:
+      - "3000:3000"
+    volumes:
+      - picoclaw-data:/app/data
+      - ./workspace:/app/workspace:ro
+    restart: unless-stopped
+
+volumes:
+  picoclaw-data:

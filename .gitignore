@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+
+# Build
+dist/
+
+# Environment
+.env
+.env.local
+
+# Runtime data
+data/
+*.jsonl
+
+# Python (second-brain)
+second-brain/.venv/
+second-brain/__pycache__/
+second-brain/src/**/__pycache__/
+*.pyc
+
+# Vault personal data
+second-brain/vault/daily/
+second-brain/vault/thoughts/ideas/*.md
+second-brain/vault/thoughts/learnings/*.md
+second-brain/vault/thoughts/reflections/*.md
+second-brain/vault/thoughts/projects/*.md
+second-brain/vault/thoughts/tasks/*.md
+second-brain/vault/weekly/*.md
+second-brain/vault/summaries/*.md
+second-brain/vault/blog/*.md
+second-brain/vault/attachments/
+second-brain/vault/.sessions/
+!second-brain/vault/**/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log
